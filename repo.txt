@@ -1,0 +1,2 @@
+https://github.com/Ocyy17/Latihan-Laravel2/tree/LatihanAutentikasi (link branch)
+https://github.com/Ocyy17/Latihan-Laravel2.git (link repo)
